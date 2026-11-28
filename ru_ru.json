@@ -1,0 +1,11 @@
+{
+  "itemGroup.nuclearchemistry": "Ядерная химия",
+  "block.nuclearchemistry.uranium_ore": "Урановая руда",
+  "block.nuclearchemistry.lead_ore": "Свинцовая руда",
+  "block.nuclearchemistry.uranium_block": "Урановый блок",
+  "block.nuclearchemistry.lead_block": "Свинцовый блок",
+  "item.nuclearchemistry.raw_uranium": "Сырой уран",
+  "item.nuclearchemistry.raw_lead": "Сырой свинец",
+  "item.nuclearchemistry.uranium_ingot": "Урановый слиток",
+  "item.nuclearchemistry.lead_ingot": "Свинцовый слиток"
+}

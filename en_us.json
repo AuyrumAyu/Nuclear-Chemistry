@@ -1,0 +1,11 @@
+{
+  "itemGroup.nuclearchemistry": "Nuclear Chemistry",
+  "block.nuclearchemistry.uranium_ore": "Uranium Ore",
+  "block.nuclearchemistry.lead_ore": "Lead Ore",
+  "block.nuclearchemistry.uranium_block": "Block of Uranium",
+  "block.nuclearchemistry.lead_block": "Block of Lead",
+  "item.nuclearchemistry.raw_uranium": "Raw Uranium",
+  "item.nuclearchemistry.raw_lead": "Raw Lead",
+  "item.nuclearchemistry.uranium_ingot": "Uranium Ingot",
+  "item.nuclearchemistry.lead_ingot": "Lead Ingot"
+}
